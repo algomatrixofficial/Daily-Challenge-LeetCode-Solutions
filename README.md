@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0666-path-sum-iv](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/0666-path-sum-iv) |
+| [1357-apply-discount-every-n-orders](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1740-find-distance-in-a-binary-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1740-find-distance-in-a-binary-tree) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1814-count-nice-pairs-in-an-array](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1814-count-nice-pairs-in-an-array) |
@@ -95,6 +96,7 @@
 | [1254-number-of-closed-islands](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1288-remove-covered-intervals](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1288-remove-covered-intervals) |
+| [1357-apply-discount-every-n-orders](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1396-count-servers-that-communicate](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/1396-count-servers-that-communicate/) | undefined |
 | [1480-running-sum-of-1d-array](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
@@ -477,6 +479,7 @@
 ## Design
 |  |
 | ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1845-seat-reservation-manager](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1845-seat-reservation-manager) |
 | [1865-finding-pairs-with-a-certain-sum](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1865-finding-pairs-with-a-certain-sum) |
 | [1993-operations-on-tree](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1993-operations-on-tree) |
