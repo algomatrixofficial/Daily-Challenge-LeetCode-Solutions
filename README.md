@@ -123,6 +123,7 @@
 | [0039-combination-sum](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0051-n-queens) |
+| [0074-search-a-2d-matrix](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0079-word-search) |
 | [0162-find-peak-element](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0198-house-robber) |
@@ -290,6 +291,7 @@
 ## Matrix
 |  |
 | ------- |
+| [0074-search-a-2d-matrix](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0079-word-search) |
 | [0994-rotting-oranges](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0994-rotting-oranges) |
 | [1254-number-of-closed-islands](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
@@ -320,6 +322,7 @@
 | [0004-median-of-two-sorted-arrays](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0035-search-insert-position) |
+| [0074-search-a-2d-matrix](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0074-search-a-2d-matrix) |
 | [0162-find-peak-element](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0162-find-peak-element) |
 | [0374-guess-number-higher-or-lower](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0875-koko-eating-bananas](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0875-koko-eating-bananas) |
