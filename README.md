@@ -281,6 +281,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0199-binary-tree-right-side-view) |
+| [0279-perfect-squares](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0279-perfect-squares) |
 | [0399-evaluate-division](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0841-keys-and-rooms) |
@@ -495,6 +496,7 @@
 | [0062-unique-paths](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0172-factorial-trailing-zeroes) |
+| [0279-perfect-squares](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0279-perfect-squares) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
@@ -565,6 +567,7 @@
 | [0139-word-break](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0198-house-robber) |
+| [0279-perfect-squares](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0279-perfect-squares) |
 | [0338-counting-bits](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0435-non-overlapping-intervals](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0435-non-overlapping-intervals) |
@@ -1010,4 +1013,12 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0139-word-break) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0279-perfect-squares) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0279-perfect-squares](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0279-perfect-squares) |
 <!---LeetCode Topics End-->
