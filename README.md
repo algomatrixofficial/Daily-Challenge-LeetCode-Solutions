@@ -173,6 +173,7 @@
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
@@ -569,6 +570,7 @@
 | [0062-unique-paths](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0172-factorial-trailing-zeroes) |
+| [0189-rotate-array](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0279-perfect-squares](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0279-perfect-squares) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -615,6 +617,7 @@
 | [0141-linked-list-cycle](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0148-sort-list) |
+| [0189-rotate-array](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0295-find-median-from-data-stream](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0345-reverse-vowels-of-a-string](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
