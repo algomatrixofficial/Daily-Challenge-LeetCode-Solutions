@@ -564,6 +564,7 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0295-find-median-from-data-stream](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0345-reverse-vowels-of-a-string](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0392-is-subsequence) |
@@ -885,6 +886,7 @@
 ## Linked List
 |  |
 | ------- |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0206-reverse-linked-list](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0328-odd-even-linked-list) |
