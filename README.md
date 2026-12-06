@@ -243,6 +243,7 @@
 | [1254-number-of-closed-islands](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1396-count-servers-that-communicate](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/1396-count-servers-that-communicate/) | undefined |
+| [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1730-shortest-path-to-get-food](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1730-shortest-path-to-get-food) |
 | [1740-find-distance-in-a-binary-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1740-find-distance-in-a-binary-tree) |
 | [1905-count-sub-islands](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1905-count-sub-islands) |
@@ -584,6 +585,7 @@
 | [1267-count-servers-that-communicate](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1396-count-servers-that-communicate](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/1396-count-servers-that-communicate/) | undefined |
+| [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [1644-lowest-common-ancestor-of-a-binary-tree-ii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1644-lowest-common-ancestor-of-a-binary-tree-ii) |
 | [1740-find-distance-in-a-binary-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1740-find-distance-in-a-binary-tree) |
 | [1905-count-sub-islands](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1905-count-sub-islands) |
@@ -656,6 +658,7 @@
 | [0547-number-of-provinces](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0841-keys-and-rooms) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
 | [2039-the-time-when-the-network-becomes-idle](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/2039-the-time-when-the-network-becomes-idle) |
 | [2076-process-restricted-friend-requests](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
