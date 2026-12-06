@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0208-implement-trie-prefix-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0666-path-sum-iv](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/0666-path-sum-iv) |
 | [1207-unique-number-of-occurrences](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1357-apply-discount-every-n-orders](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
@@ -45,6 +46,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0072-edit-distance](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0072-edit-distance) |
+| [0208-implement-trie-prefix-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0345-reverse-vowels-of-a-string](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0394-decode-string) |
@@ -587,6 +589,7 @@
 ## Design
 |  |
 | ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0933-number-of-recent-calls](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0933-number-of-recent-calls) |
 | [1357-apply-discount-every-n-orders](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1845-seat-reservation-manager](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1845-seat-reservation-manager) |
@@ -880,4 +883,8 @@
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1143-longest-common-subsequence) |
+## Trie
+|  |
+| ------- |
+| [0208-implement-trie-prefix-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 <!---LeetCode Topics End-->
