@@ -12,6 +12,7 @@
 | [0139-word-break](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0146-lru-cache) |
 | [0208-implement-trie-prefix-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0347-top-k-frequent-elements](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0560-subarray-sum-equals-k](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -692,6 +693,7 @@
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0146-lru-cache) |
 | [0208-implement-trie-prefix-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0295-find-median-from-data-stream](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0901-online-stock-span](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0901-online-stock-span) |
@@ -899,6 +901,7 @@
 | [0138-copy-list-with-random-pointer](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0328-odd-even-linked-list) |
 | [2074-reverse-nodes-in-even-length-groups](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/2074-reverse-nodes-in-even-length-groups) |
@@ -1111,4 +1114,8 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0142-linked-list-cycle-ii) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
