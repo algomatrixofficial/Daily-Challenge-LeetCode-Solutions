@@ -44,6 +44,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0394-decode-string) |
+| [0399-evaluate-division](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0399-evaluate-division) |
 | [0536-construct-binary-tree-from-string](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0536-construct-binary-tree-from-string) |
 | [0649-dota2-senate](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0649-dota2-senate) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -108,6 +109,7 @@
 | [0001-two-sum](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0238-product-of-array-except-self](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
 | [0334-increasing-triplet-subsequence](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0334-increasing-triplet-subsequence) |
+| [0399-evaluate-division](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0399-evaluate-division) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -236,6 +238,7 @@
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0199-binary-tree-right-side-view) |
+| [0399-evaluate-division](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0841-keys-and-rooms) |
 | [1161-maximum-level-sum-of-a-binary-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1161-maximum-level-sum-of-a-binary-tree) |
@@ -573,6 +576,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0199-binary-tree-right-side-view](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0199-binary-tree-right-side-view) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [0399-evaluate-division](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0399-evaluate-division) |
 | [0437-path-sum-iii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0437-path-sum-iii) |
 | [0536-construct-binary-tree-from-string](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0536-construct-binary-tree-from-string) |
 | [0547-number-of-provinces](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0547-number-of-provinces) |
@@ -600,6 +604,7 @@
 ## Union-Find
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0547-number-of-provinces) |
 | [1254-number-of-closed-islands](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -655,6 +660,7 @@
 ## Graph Theory
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0841-keys-and-rooms) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -723,6 +729,7 @@
 ## Shortest Path
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0399-evaluate-division) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Union Find
 |  |
@@ -801,4 +808,12 @@
 | ------- |
 | [0450-delete-node-in-a-bst](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
+## Bellman–Ford Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0399-evaluate-division) |
+## Floyd–Warshall Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0399-evaluate-division) |
 <!---LeetCode Topics End-->
