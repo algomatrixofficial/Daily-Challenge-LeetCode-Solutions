@@ -44,6 +44,7 @@
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0072-edit-distance](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0072-edit-distance) |
 | [0345-reverse-vowels-of-a-string](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0394-decode-string](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0394-decode-string) |
@@ -506,6 +507,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0072-edit-distance](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0072-edit-distance) |
 | [0198-house-robber](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
