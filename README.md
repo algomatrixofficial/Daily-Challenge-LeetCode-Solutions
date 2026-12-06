@@ -112,6 +112,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0666-path-sum-iv](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/0666-path-sum-iv) |
 | [0724-find-pivot-index](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0724-find-pivot-index) |
+| [0735-asteroid-collision](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0735-asteroid-collision) |
 | [1004-max-consecutive-ones-iii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1207-unique-number-of-occurrences](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1254-number-of-closed-islands](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
@@ -384,6 +385,7 @@
 ## Simulation
 |  |
 | ------- |
+| [0735-asteroid-collision](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0735-asteroid-collision) |
 | [1801-number-of-orders-in-the-backlog](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1801-number-of-orders-in-the-backlog) |
 | [1806-minimum-number-of-operations-to-reinitialize-a-permutation](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1806-minimum-number-of-operations-to-reinitialize-a-permutation) |
 | [1860-incremental-memory-leak](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1860-incremental-memory-leak) |
@@ -585,6 +587,7 @@
 |  |
 | ------- |
 | [0536-construct-binary-tree-from-string](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0536-construct-binary-tree-from-string) |
+| [0735-asteroid-collision](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0735-asteroid-collision) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
