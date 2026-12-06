@@ -486,6 +486,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0009-palindrome-number) |
+| [0062-unique-paths](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0062-unique-paths) |
 | [0172-factorial-trailing-zeroes](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0172-factorial-trailing-zeroes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -549,6 +550,7 @@
 | [0005-longest-palindromic-substring](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
+| [0062-unique-paths](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0072-edit-distance) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0198-house-robber](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0198-house-robber) |
@@ -888,6 +890,7 @@
 ## Combinatorics
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0062-unique-paths) |
 | [1201-ugly-number-iii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/2221-find-triangular-sum-of-an-array) |
 ## Least Common Multiple
