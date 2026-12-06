@@ -8,6 +8,7 @@
 | [0017-letter-combinations-of-a-phone-number](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0049-group-anagrams](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0138-copy-list-with-random-pointer](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0347-top-k-frequent-elements](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
@@ -891,6 +892,7 @@
 | [0023-merge-k-sorted-lists](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0025-reverse-nodes-in-k-group) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0138-copy-list-with-random-pointer](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0138-copy-list-with-random-pointer) |
 | [0206-reverse-linked-list](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0328-odd-even-linked-list) |
 | [2074-reverse-nodes-in-even-length-groups](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/2074-reverse-nodes-in-even-length-groups) |
