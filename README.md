@@ -600,6 +600,7 @@
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
+| [0901-online-stock-span](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0933-number-of-recent-calls) |
 | [1357-apply-discount-every-n-orders](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1845-seat-reservation-manager](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1845-seat-reservation-manager) |
@@ -674,6 +675,7 @@
 | [0536-construct-binary-tree-from-string](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0536-construct-binary-tree-from-string) |
 | [0735-asteroid-collision](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0901-online-stock-span) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1963-minimum-number-of-swaps-to-make-the-string-balanced](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1963-minimum-number-of-swaps-to-make-the-string-balanced) |
 | [2116-check-if-a-parentheses-string-can-be-valid](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/2116-check-if-a-parentheses-string-can-be-valid) |
@@ -803,6 +805,7 @@
 |  |
 | ------- |
 | [0739-daily-temperatures](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0901-online-stock-span) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Monotonic Queue
 |  |
@@ -861,6 +864,7 @@
 ## Data Stream
 |  |
 | ------- |
+| [0901-online-stock-span](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0901-online-stock-span) |
 | [0933-number-of-recent-calls](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0933-number-of-recent-calls) |
 ## Binary Search Tree
 |  |
