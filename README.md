@@ -673,6 +673,7 @@
 | [0399-evaluate-division](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0399-evaluate-division) |
 | [0437-path-sum-iii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0437-path-sum-iii) |
 | [0536-construct-binary-tree-from-string](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0536-construct-binary-tree-from-string) |
+| [0543-diameter-of-binary-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0547-number-of-provinces) |
 | [0666-path-sum-iv](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/0666-path-sum-iv) |
 | [0841-keys-and-rooms](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0841-keys-and-rooms) |
@@ -746,6 +747,7 @@
 | [0437-path-sum-iii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0437-path-sum-iii) |
 | [0450-delete-node-in-a-bst](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0536-construct-binary-tree-from-string](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0536-construct-binary-tree-from-string) |
+| [0543-diameter-of-binary-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0666-path-sum-iv](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/0666-path-sum-iv) |
 | [0700-search-in-a-binary-search-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0872-leaf-similar-trees](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0872-leaf-similar-trees) |
@@ -795,6 +797,7 @@
 | [0437-path-sum-iii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0437-path-sum-iii) |
 | [0450-delete-node-in-a-bst](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0450-delete-node-in-a-bst) |
 | [0536-construct-binary-tree-from-string](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0536-construct-binary-tree-from-string) |
+| [0543-diameter-of-binary-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0666-path-sum-iv](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/0666-path-sum-iv) |
 | [0700-search-in-a-binary-search-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0700-search-in-a-binary-search-tree) |
 | [0872-leaf-similar-trees](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0872-leaf-similar-trees) |
@@ -808,6 +811,7 @@
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0543-diameter-of-binary-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [2049-count-nodes-with-the-highest-score](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/2049-count-nodes-with-the-highest-score) |
 ## Linked List
