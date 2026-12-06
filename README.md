@@ -161,6 +161,7 @@
 | [0200-number-of-islands](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0200-number-of-islands) |
 | [0215-kth-largest-element-in-an-array](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0238-product-of-array-except-self](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0238-product-of-array-except-self) |
+| [0239-sliding-window-maximum](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0300-longest-increasing-subsequence) |
 | [0322-coin-change](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0322-coin-change) |
@@ -456,6 +457,7 @@
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0215-kth-largest-element-in-an-array](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [0239-sliding-window-maximum](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0295-find-median-from-data-stream](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [1268-search-suggestions-system](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1268-search-suggestions-system) |
@@ -688,6 +690,7 @@
 |  |
 | ------- |
 | [0076-minimum-window-substring](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0076-minimum-window-substring) |
+| [0239-sliding-window-maximum](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0643-maximum-average-subarray-i](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [1004-max-consecutive-ones-iii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
@@ -968,6 +971,7 @@
 ## Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0649-dota2-senate](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0649-dota2-senate) |
 | [0933-number-of-recent-calls](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0933-number-of-recent-calls) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
@@ -980,6 +984,7 @@
 ## Monotonic Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Combinatorics
 |  |
@@ -1136,4 +1141,8 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0146-lru-cache) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
