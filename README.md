@@ -118,6 +118,7 @@
 | [0001-two-sum](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/0001-two-sum) |
 | [0039-combination-sum](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0051-n-queens) |
 | [0162-find-peak-element](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0198-house-robber) |
 | [0215-kth-largest-element-in-an-array](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
@@ -619,6 +620,7 @@
 | [0022-generate-parentheses](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0046-permutations) |
+| [0051-n-queens](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0051-n-queens) |
 | [1849-splitting-a-string-into-descending-consecutive-values](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1849-splitting-a-string-into-descending-consecutive-values) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2048-next-greater-numerically-balanced-number](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/2048-next-greater-numerically-balanced-number) |
@@ -912,4 +914,8 @@
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [1268-search-suggestions-system](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1268-search-suggestions-system) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
