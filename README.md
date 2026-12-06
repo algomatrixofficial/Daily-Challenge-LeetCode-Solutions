@@ -122,6 +122,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0643-maximum-average-subarray-i](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0666-path-sum-iv](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/0666-path-sum-iv) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0724-find-pivot-index](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0735-asteroid-collision) |
 | [0875-koko-eating-bananas](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0875-koko-eating-bananas) |
@@ -335,6 +336,7 @@
 | [0334-increasing-triplet-subsequence](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0649-dota2-senate](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0649-dota2-senate) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [1785-minimum-elements-to-add-to-form-a-given-sum](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1785-minimum-elements-to-add-to-form-a-given-sum) |
 | [1792-maximum-average-pass-ratio](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1792-maximum-average-pass-ratio) |
 | [1798-maximum-number-of-consecutive-values-you-can-make](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1798-maximum-number-of-consecutive-values-you-can-make) |
@@ -506,6 +508,7 @@
 | ------- |
 | [0198-house-robber](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0198-house-robber) |
 | [0392-is-subsequence](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0392-is-subsequence) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0790-domino-and-tromino-tiling](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0790-domino-and-tromino-tiling) |
 | [1137-n-th-tribonacci-number](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1143-longest-common-subsequence](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1143-longest-common-subsequence) |
