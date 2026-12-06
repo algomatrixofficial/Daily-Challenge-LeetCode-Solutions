@@ -6,6 +6,7 @@
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0139-word-break](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0666-path-sum-iv](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/0666-path-sum-iv) |
 | [1207-unique-number-of-occurrences](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
@@ -51,6 +52,7 @@
 | [0032-longest-valid-parentheses](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0032-longest-valid-parentheses) |
 | [0072-edit-distance](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0072-edit-distance) |
 | [0079-word-search](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0079-word-search) |
+| [0139-word-break](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [0345-reverse-vowels-of-a-string](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0392-is-subsequence) |
@@ -131,6 +133,7 @@
 | [0079-word-search](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0079-word-search) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0139-word-break](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0139-word-break) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0162-find-peak-element) |
 | [0198-house-robber](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0198-house-robber) |
@@ -558,6 +561,7 @@
 | [0070-climbing-stairs](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0072-edit-distance) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0139-word-break](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0198-house-robber) |
 | [0338-counting-bits](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0392-is-subsequence) |
@@ -980,6 +984,7 @@
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0139-word-break) |
 | [1137-n-th-tribonacci-number](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
 ## Longest Common Subsequence
 |  |
@@ -988,6 +993,7 @@
 ## Trie
 |  |
 | ------- |
+| [0139-word-break](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0139-word-break) |
 | [0208-implement-trie-prefix-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
 | [1268-search-suggestions-system](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1268-search-suggestions-system) |
 ## Algorithm X
@@ -998,4 +1004,8 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
