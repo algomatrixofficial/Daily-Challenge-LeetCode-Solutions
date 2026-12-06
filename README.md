@@ -54,6 +54,7 @@
 | [0536-construct-binary-tree-from-string](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0536-construct-binary-tree-from-string) |
 | [0649-dota2-senate](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0649-dota2-senate) |
 | [1143-longest-common-subsequence](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1143-longest-common-subsequence) |
+| [1268-search-suggestions-system](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1268-search-suggestions-system) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1657-determine-if-two-strings-are-close](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1768-merge-strings-alternately](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1768-merge-strings-alternately) |
@@ -134,6 +135,7 @@
 | [1207-unique-number-of-occurrences](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1254-number-of-closed-islands](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [1268-search-suggestions-system](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1268-search-suggestions-system) |
 | [1288-remove-covered-intervals](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1288-remove-covered-intervals) |
 | [1357-apply-discount-every-n-orders](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -308,6 +310,7 @@
 | [0875-koko-eating-bananas](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0875-koko-eating-bananas) |
 | [1004-max-consecutive-ones-iii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1201-ugly-number-iii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
+| [1268-search-suggestions-system](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1268-search-suggestions-system) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/1486-find-the-distance-value-between-two-arrays/) | undefined |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -378,6 +381,7 @@
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
+| [1268-search-suggestions-system](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1268-search-suggestions-system) |
 | [1792-maximum-average-pass-ratio](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1792-maximum-average-pass-ratio) |
 | [1801-number-of-orders-in-the-backlog](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1801-number-of-orders-in-the-backlog) |
 | [1834-single-threaded-cpu](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1834-single-threaded-cpu) |
@@ -400,6 +404,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0215-kth-largest-element-in-an-array) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [1268-search-suggestions-system](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1268-search-suggestions-system) |
 | [1288-remove-covered-intervals](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1288-remove-covered-intervals) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1486-find-the-distance-value-between-two-arrays](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/1486-find-the-distance-value-between-two-arrays/) | undefined |
@@ -887,4 +892,5 @@
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0208-implement-trie-prefix-tree) |
+| [1268-search-suggestions-system](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1268-search-suggestions-system) |
 <!---LeetCode Topics End-->
