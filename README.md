@@ -45,6 +45,7 @@
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0022-generate-parentheses) |
 | [0072-edit-distance](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0072-edit-distance) |
@@ -520,6 +521,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0345-reverse-vowels-of-a-string](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0392-is-subsequence) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -543,6 +545,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0022-generate-parentheses) |
 | [0072-edit-distance](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0072-edit-distance) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -978,4 +981,8 @@
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0051-n-queens) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
