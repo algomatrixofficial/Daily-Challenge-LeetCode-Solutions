@@ -3,25 +3,23 @@ import java.util.*;
 
 class Solution {
     public boolean isPalindrome(ListNode head) {
-        ArrayList<Integer> list = new ArrayList<>();
+        Stack<Integer> stack = new Stack<>();
 
         ListNode temp = head;
 
         while (temp != null) {
-            list.add(temp.val);
+            stack.push(temp.val);
             temp = temp.next;
         }
 
-        int left = 0;
-        int right = list.size() - 1;
+        temp = head;
 
-        while (left < right) {
-            if (!list.get(left).equals(list.get(right))) {
+        while (temp != null) {
+            if (temp.val != stack.pop()) {
                 return false;
             }
 
-            left++;
-            right--;
+            temp = temp.next;
         }
 
         return true;
