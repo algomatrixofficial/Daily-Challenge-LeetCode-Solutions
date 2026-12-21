@@ -1,27 +1,52 @@
 
-import java.util.*;
-
 class Solution {
-    public boolean isPalindrome(ListNode head) {
-        Stack<Integer> stack = new Stack<>();
 
-        ListNode temp = head;
+    public ListNode reverse(ListNode head) {
+        ListNode prev = null;
 
-        while (temp != null) {
-            stack.push(temp.val);
-            temp = temp.next;
+        while (head != null) {
+            ListNode next = head.next;
+            head.next = prev;
+            prev = head;
+            head = next;
         }
 
-        temp = head;
+        return prev;
+    }
 
-        while (temp != null) {
-            if (temp.val != stack.pop()) {
-                return false;
+    public boolean isPalindrome(ListNode head) {
+
+        if (head == null || head.next == null) {
+            return true;
+        }
+
+        ListNode slow = head;
+        ListNode fast = head;
+
+        while (fast != null && fast.next != null) {
+            slow = slow.next;
+            fast = fast.next.next;
+        }
+
+        ListNode secondHalf = reverse(slow);
+
+        ListNode left = head;
+        ListNode right = secondHalf;
+
+        boolean result = true;
+
+        while (right != null) {
+            if (left.val != right.val) {
+                result = false;
+                break;
             }
 
-            temp = temp.next;
+            left = left.next;
+            right = right.next;
         }
 
-        return true;
+        reverse(secondHalf);
+
+        return result;
     }
 }
