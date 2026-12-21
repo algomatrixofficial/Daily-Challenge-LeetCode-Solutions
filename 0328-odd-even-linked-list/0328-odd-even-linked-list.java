@@ -1,6 +1,4 @@
 
-import java.util.*;
-
 class Solution {
     public ListNode oddEvenList(ListNode head) {
 
@@ -8,37 +6,33 @@ class Solution {
             return null;
         }
 
-        ArrayList<Integer> odd = new ArrayList<>();
-        ArrayList<Integer> even = new ArrayList<>();
+        ListNode oddDummy = new ListNode(-1);
+        ListNode evenDummy = new ListNode(-1);
+
+        ListNode odd = oddDummy;
+        ListNode even = evenDummy;
 
         int index = 1;
-        ListNode temp = head;
 
-        while (temp != null) {
+        while (head != null) {
+
+            ListNode next = head.next;
+            head.next = null;
 
             if (index % 2 == 1) {
-                odd.add(temp.val);
+                odd.next = head;
+                odd = odd.next;
             } else {
-                even.add(temp.val);
+                even.next = head;
+                even = even.next;
             }
 
             index++;
-            temp = temp.next;
+            head = next;
         }
 
-        ListNode dummy = new ListNode(-1);
-        ListNode curr = dummy;
+        odd.next = evenDummy.next;
 
-        for (int val : odd) {
-            curr.next = new ListNode(val);
-            curr = curr.next;
-        }
-
-        for (int val : even) {
-            curr.next = new ListNode(val);
-            curr = curr.next;
-        }
-
-        return dummy.next;
+        return oddDummy.next;
     }
 }
