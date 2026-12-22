@@ -56,6 +56,7 @@
 | [2833-count-zero-request-servers](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/2833-count-zero-request-servers/) | undefined |
 | [3331-find-subtree-sizes-after-changes](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3714-longest-balanced-substring-ii](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/3714-longest-balanced-substring-ii) |
 | [3717-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/3717-minimum-operations-to-make-elements-within-k-subarrays-equal/) | undefined |
 ## String
@@ -122,6 +123,7 @@
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3714-longest-balanced-substring-ii](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/3714-longest-balanced-substring-ii) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
@@ -145,6 +147,7 @@
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/2131-longest-palindrome-by-concatenating-two-letter-words) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2170-minimum-operations-to-make-the-array-alternating](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/2170-minimum-operations-to-make-the-array-alternating) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Array
 |  |
 | ------- |
@@ -491,6 +494,7 @@
 | [2171-removing-minimum-number-of-magic-beans](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/2171-removing-minimum-number-of-magic-beans) |
 | [2178-maximum-split-of-positive-even-integers](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/2178-maximum-split-of-positive-even-integers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3946-maximum-number-of-items-from-sale-i) |
@@ -561,6 +565,7 @@
 | [2747-count-zero-request-servers](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2833-count-zero-request-servers](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/2833-count-zero-request-servers/) | undefined |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Simulation
