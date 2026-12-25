@@ -356,6 +356,7 @@
 | [0322-coin-change](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0322-coin-change) |
 | [0399-evaluate-division](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0399-evaluate-division) |
 | [0547-number-of-provinces](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0547-number-of-provinces) |
+| [0672-bulb-switcher-ii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0742-closest-leaf-in-a-binary-tree) |
 | [0841-keys-and-rooms](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0841-keys-and-rooms) |
 | [0994-rotting-oranges](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0994-rotting-oranges) |
@@ -446,6 +447,7 @@
 | [0136-single-number](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0136-single-number) |
 | [0287-find-the-duplicate-number](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0338-counting-bits) |
+| [0672-bulb-switcher-ii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1318-minimum-flips-to-make-a-or-b-equal-to-c](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1318-minimum-flips-to-make-a-or-b-equal-to-c) |
 | [1829-maximum-xor-for-each-query](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1829-maximum-xor-for-each-query) |
 | [1915-number-of-wonderful-substrings](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/1915-number-of-wonderful-substrings) |
@@ -606,6 +608,7 @@
 | [0279-perfect-squares](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0279-perfect-squares) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1137-n-th-tribonacci-number) |
 | [1201-ugly-number-iii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1201-ugly-number-iii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -847,6 +850,7 @@
 | [0543-diameter-of-binary-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0547-number-of-provinces) |
 | [0666-path-sum-iv](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/0666-path-sum-iv) |
+| [0672-bulb-switcher-ii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0742-closest-leaf-in-a-binary-tree](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0742-closest-leaf-in-a-binary-tree) |
 | [0841-keys-and-rooms](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0841-keys-and-rooms) |
 | [0872-leaf-similar-trees](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0872-leaf-similar-trees) |
