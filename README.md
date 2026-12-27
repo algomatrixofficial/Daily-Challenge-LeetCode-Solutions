@@ -132,6 +132,7 @@
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3884-first-matching-character-from-both-ends](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [3983-subsequence-after-one-replacement](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Counting
@@ -600,6 +601,7 @@
 | [3360-stone-removal-game](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -643,6 +645,7 @@
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/4116-minimum-moves-to-equal-array-elements-iii/) | undefined |
 ## Two Pointers
 |  |
