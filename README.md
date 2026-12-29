@@ -320,6 +320,7 @@
 | [2352-equal-row-and-column-pairs](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/2352-equal-row-and-column-pairs) |
 | [2387-median-of-a-row-wise-sorted-matrix](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/2387-median-of-a-row-wise-sorted-matrix) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/2462-total-cost-to-hire-k-workers) |
+| [2473-minimum-cost-to-buy-apples](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/2473-minimum-cost-to-buy-apples) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2833-count-zero-request-servers](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/2833-count-zero-request-servers/) | undefined |
@@ -530,6 +531,7 @@
 | [2146-k-highest-ranked-items-within-a-price-range](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/2146-k-highest-ranked-items-within-a-price-range) |
 | [2336-smallest-number-in-infinite-set](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/2336-smallest-number-in-infinite-set) |
 | [2462-total-cost-to-hire-k-workers](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/2462-total-cost-to-hire-k-workers) |
+| [2473-minimum-cost-to-buy-apples](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/2473-minimum-cost-to-buy-apples) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3717-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/main/3717-minimum-operations-to-make-elements-within-k-subarrays-equal/) | undefined |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
@@ -977,6 +979,7 @@
 | [2039-the-time-when-the-network-becomes-idle](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/2039-the-time-when-the-network-becomes-idle) |
 | [2076-process-restricted-friend-requests](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/2097-valid-arrangement-of-pairs) |
+| [2473-minimum-cost-to-buy-apples](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/2473-minimum-cost-to-buy-apples) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Binary Tree
@@ -1074,6 +1077,7 @@
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/0399-evaluate-division) |
+| [2473-minimum-cost-to-buy-apples](https://github.com/reddyhemanth694/Daily-Challenge-LeetCode-Solutions/tree/master/2473-minimum-cost-to-buy-apples) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/hemanthreddyy98-hub/LeetCode-Solutions/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Union Find
 |  |
