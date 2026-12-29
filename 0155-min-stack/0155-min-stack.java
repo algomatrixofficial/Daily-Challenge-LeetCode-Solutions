@@ -1,16 +1,24 @@
 class MinStack {
-    private final Deque<int[]> stack = new ArrayDeque<>(); 
+    private Deque<int[]> stack;
 
-    public MinStack() {}
-
-    public void push(int val) {
-        int min = stack.isEmpty() ? val : Math.min(val, stack.peek()[1]);
-        stack.push(new int[]{val, min});
+    public MinStack() {
+        stack = new ArrayDeque<>();
     }
 
-    public void pop() { stack.pop(); }
+    public void push(int value) {
+        int min = stack.isEmpty() ? value : Math.min(value, stack.peek()[1]);
+        stack.push(new int[]{value, min});
+    }
 
-    public int top() { return stack.peek()[0]; }
+    public void pop() {
+        stack.pop();
+    }
 
-    public int getMin() { return stack.peek()[1]; }
+    public int top() {
+        return stack.peek()[0];
+    }
+
+    public int getMin() {
+        return stack.peek()[1];
+    }
 }
